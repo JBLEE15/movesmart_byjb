@@ -2,7 +2,7 @@
 const $=id=>document.getElementById(id);
 const result=$('results'),find=$('find'),origin=$('origin'),destination=$('destination');if(!result||!find||!origin||!destination)return;
 // Set after deploying geocode_worker.js to Cloudflare Workers. Example: https://movesmart-geocode.YOURSUBDOMAIN.workers.dev
-const GEOCODE_ENDPOINT='';
+const GEOCODE_ENDPOINT='https://movesmart-geocode.betheiniesta.workers.dev';
 const box=document.createElement('section');box.id='officialRoutes';box.style.margin='16px 0';
 box.innerHTML=`<div id="msLinkGrid" style="display:grid;grid-template-columns:1fr;gap:10px"></div>
 <p id="msLinkNote" class="muted" role="status"></p>
